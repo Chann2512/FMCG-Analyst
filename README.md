@@ -159,22 +159,22 @@ To complement the machine learning pipeline, an interactive Power BI dashboard w
 ### 1. Overview Dashboard
 The Overview page summarizes the company's overall performance through executive KPIs, monthly sales trends, top-performing categories, and a geographic revenue map. It serves as the main entry point for monitoring business performance.
 
-> `![Overview](https://github.com/Chann2512/FMCG-Analyst/blob/main/FMCG%20Visualization%201.png)`
+> ![Overview](https://github.com/Chann2512/FMCG-Analyst/blob/main/FMCG%20Visualization%201.png)
 
 ### 2. Product Analytics Dashboard
 This page analyzes product performance by identifying top-selling and low-performing products, comparing revenue against order volume, and using a Pareto chart to highlight the categories contributing most of the total revenue.
 
-> `![Products](https://github.com/Chann2512/FMCG-Analyst/blob/main/FMCG%20Visualization%202.png)`
+> ![Products](https://github.com/Chann2512/FMCG-Analyst/blob/main/FMCG%20Visualization%202.png)
 
 ### 3. Employee Performance Dashboard
 The Employee dashboard evaluates operational efficiency through metrics such as revenue per employee, processed orders, average working days, and employee demographics, together with detailed employee rankings.
  
-> `![Employees](https://github.com/Chann2512/FMCG-Analyst/blob/main/FMCG%20Visualization%203.png)`
+> ![Employees](https://github.com/Chann2512/FMCG-Analyst/blob/main/FMCG%20Visualization%203.png)
 
 ### 4. Customer Segmentation Dashboard
 This dashboard visualizes the K-Means customer segmentation results using RFM features. It presents customer clusters, revenue contribution, repeat purchase behavior, and a Customer Priority Matrix to support retention and marketing strategies.
 
-> `![Customer Segmentation](https://github.com/Chann2512/FMCG-Analyst/blob/main/FMCG%20Visualization%204.png)`
+> ![Customer Segmentation](https://github.com/Chann2512/FMCG-Analyst/blob/main/FMCG%20Visualization%204.png)
 
 
 ## 📈 Executive Insights & Actionable Strategy
