@@ -200,3 +200,8 @@ Deploying this pipeline across the analytical framework generated key operationa
 ### 💼 Long-Term Vision
 * Integrate customer priority quadrants directly into corporate CRM databases.
 * Optimize inventory planning by forecasting segment-specific demand cycles during annual mega-sale periods.
+
+---
+## 🔗 Live Dashboard
+
+👉 [View on Power BI](https://app.powerbi.com/groups/me/reports/4c36017f-6020-4e4a-883b-41d3c7e53d20?ctid=be8329a7-7218-49a3-9ac1-d7b954563f39&pbi_source=linkShare)
